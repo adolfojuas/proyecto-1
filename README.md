@@ -63,33 +63,35 @@ Incluye **memoria conversacional** (últimos 4 intercambios) para mantener el co
 ### 1. Clonar el repositorio
 ```bash
 git clone https://github.com/tu-usuario/linea4-rag-chatbot.git
-cd linea4-rag-chatbot
-
-2. Crear entorno virtual (recomendado)
+cd linea4-rag-chatbot   
+```
+### 2. Crear entorno virtual (recomendado)
+```bash
 python -m venv venv
 # Windows:
 venv\Scripts\activate
 # Linux/Mac:
 source venv/bin/activate
-
-3. Instalar dependencias
+```
+### 3. Instalar dependencias
+```bash
 pip install -r requirements.txt
+```
+### 4. Configurar API key de Gemini
+Ve a [Google AI Studio](https://aistudio.google.com/apikey).
+- Inicia sesión con tu cuenta de Google.
+- Haz clic en **"Create API Key"**.
+- Copia la clave.
 
-4. Configurar API key de Gemini
-Ve a Google AI Studio.
-
-Inicia sesión con tu cuenta de Google.
-
-Haz clic en "Create API Key".
-
-Copia la clave.
-
-Crea un archivo .env en la raíz del proyecto con:
+Crea un archivo `.env` en la raíz del proyecto con:
+```env
 GOOGLE_API_KEY=tu_clave_aqui
-
-5. Ejecutar la aplicación
+```
+### 5. Ejecutar la aplicación
+```bash
 streamlit run src/app.py
 Se abrirá automáticamente http://localhost:8501 en tu navegador.
+```
 
 🖥️ Uso
 1. el panel izquierdo, haz clic en "Carga un PDF" y selecciona un documento (máx 200 páginas).
@@ -141,11 +143,6 @@ Este proyecto fue desarrollado como trabajo académico para la Línea 4 del curs
 No se aceptan contribuciones externas, pero puedes hacer fork para tu propio aprendizaje..
 
 ✍️ Autor
-Tu Nombre – [tucorreo@ejemplo.com] – GitHub
+Adolfo Juarez – [adolfojuarez.jpg@gmail.com] – adolfojuas
 
-🙏 Agradecimientos
-Google por Gemini API.
 
-LangChain, FAISS, HuggingFace y Streamlit por las librerías.
-
-Profesor del curso M503 por la guía.

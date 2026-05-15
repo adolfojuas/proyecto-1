@@ -1,0 +1,48 @@
+# Entorno virtual
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Variables de entorno (claves API)
+.env
+.env.local
+.env.*.local
+
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Archivos de distribución
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Archivos de base de datos vectorial (si guardas FAISS localmente)
+*.faiss
+*.pkl
+
+# Archivos de logs
+*.log
+logs/
+
+# Archivos de configuración de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de Streamlit
+.streamlit/secrets.toml
+
+# Archivos temporales
+*.tmp
+temp/

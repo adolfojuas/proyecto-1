@@ -1,18 +1,19 @@
-# Roadmap
+# Roadmap formativo – Línea 4
 
-## Objetivo
+## Cursos base (obligatorios)
 
-Construir un chatbot RAG que permita consultar el contenido de documentos PDF usando memoria de contexto.
+| Tema | Recurso | Horas | Estado |
+|------|---------|-------|--------|
+| Git & GitHub | Curso COMPLETO de GIT y GITHUB desde CERO para PRINCIPIANTES 
+| Entornos y herramientas | [VS Code Python Tutorial](https://www.youtube.com/watch?v=TbzrOz8HbFM) | 3h| ✅ |
 
-## Fases
+## Cursos de especialización (Línea 4)
 
-1. Ingesta y vectorización de documentos.
-2. Creación de la cadena de recuperación y generación.
-3. Integración con Streamlit.
-4. Pruebas y ajustes de memoria.
+| Tema | Recurso | Horas | Estado |
+|------|---------|-------|--------|
+| RAG con LangChain | [LangChain RAG Tutorial](https://python.langchain.com/docs/tutorials/rag/) | 5h | ✅ |
+| Embeddings y búsqueda vectorial | [Sentence-Transformers + FAISS](https://www.sbert.net/examples/applications/semantic-search/README.html) | 2h | ✅ |
+| API de Gemini | [Google Gemini API Quickstart](https://ai.google.dev/gemini-api/docs/quickstart) | 2h | ✅ |
+| Streamlit para prototipos | [Streamlit Docs](https://docs.streamlit.io/) | 1h | ✅ |
 
-## Próximos pasos
-
-- Añadir soporte para múltiples fuentes.
-- Mejorar la gestión de contexto de conversación.
-- Implementar una interfaz más completa para cargar archivos.
+**Total horas estimadas:** h
